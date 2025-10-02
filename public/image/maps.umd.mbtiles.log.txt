@@ -1,0 +1,37 @@
+D:\electron-react-offline-map\public\image\maps.umd.mbtiles opened.
+Create tables...
+Tables created.
+ 
+Begin to export...
+1: 72/51.png OK
+2: 72/52.png OK
+3: 72/53.png OK
+4: 72/54.png OK
+5: 72/55.png OK
+6: 72/56.png OK
+7: 73/51.png OK
+8: 73/52.png OK
+9: 73/53.png OK
+10: 73/54.png OK
+11: 73/55.png OK
+12: 73/56.png OK
+13: 74/51.png OK
+14: 74/52.png OK
+15: 74/53.png OK
+16: 74/54.png OK
+17: 74/55.png OK
+18: 74/56.png OK
+19: 75/51.png OK
+20: 75/52.png OK
+21: 75/53.png OK
+22: 75/54.png OK
+23: 75/55.png OK
+24: 75/56.png OK
+25: 76/51.png OK
+26: 76/52.png OK
+27: 76/53.png OK
+28: 76/54.png OK
+29: 76/55.png OK
+30: 76/56.png OK
+Export finished.
+Finished: D:\electron-react-offline-map\public\image\maps.umd.mbtiles

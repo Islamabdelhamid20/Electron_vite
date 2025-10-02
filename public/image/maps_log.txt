@@ -1,0 +1,100 @@
+Project: D:\electron-react-offline-map\public\image\maps.umd
+Log begin......v=10.223
+Now time is:10/1/2025 4:27:14 PM
+
+[MapsType]
+MapsTypeID=0
+MapsTypeName=Google Street Maps - xLocal language
+
+TileWidth =256
+TileHeight=256
+
+Left Longitude  input= 24
+Right Longitude input= 36
+Top Latitude    input= 32.5
+Bottom Latitude input= 21.5
+
+MinX = 72
+MinY = 51
+MaxX = 76
+MaxY = 56
+
+Left Longitude  download=22.5
+Right Longitude download=36.5625
+Top Latitude    download=34.307143856288
+Bottom Latitude download=19.3111433550646
+
+Total count of images would be downloaded: 30
+
+Zoom level: 7
+
+path: D:\electron-react-offline-map\public\image\
+
+
+Start downloading...
+-----------------------------------------
+
+Writing list file, please wait...this may take some time...
+Write list file OK!
+
+
+Writing status file, please wait...this may take some time...
+Write status file OK!
+
+Initializing array, please wait...this may take some time...
+Initializing array OK!
+ 
+
+Checking missing tiles and re-download them, please wait...
+
+T2 7/73/54.png: OK
+T4 7/75/54.png: OK
+T0 7/74/53.png: OK
+T1 7/73/53.png: OK
+T5 7/75/53.png: OK
+T3 7/74/54.png: OK
+T6 7/75/52.png: OK
+T7 7/74/52.png: OK
+T13 7/73/55.png: OK
+T10 7/72/53.png: OK
+T11 7/72/54.png: OK
+T8 7/73/52.png: OK
+T12 7/72/55.png: OK
+T9 7/72/52.png: OK
+
+Checking missing tiles and re-download them, please wait...
+
+T14 7/74/55.png: OK
+T15 7/75/55.png: OK
+T16 7/76/55.png: OK
+T17 7/76/54.png: OK
+T18 7/76/53.png: OK
+T20 7/76/51.png: OK
+T21 7/75/51.png: OK
+T22 7/74/51.png: OK
+T19 7/76/52.png: OK
+T23 7/73/51.png: OK
+T24 7/72/51.png: OK
+T27 7/74/56.png: OK
+T25 7/72/56.png: OK
+T29 7/76/56.png: OK
+T26 7/73/56.png: OK
+T28 7/75/56.png: OK
+
+Checking missing tiles and re-download them, please wait...
+
+
+All tiles are downloaded!
+
+
+Now time:10/1/2025 4:27:26 PM
+Writing status file now...please wait...
+Write status file OK.
+
+--------------------------------
+Task finished!
+
+Now time:10/1/2025 4:27:26 PM
+
+Log file has been saved as: 
+D:\electron-react-offline-map\public\image\maps_log.txt

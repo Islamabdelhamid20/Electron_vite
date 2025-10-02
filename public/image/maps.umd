@@ -1,0 +1,35 @@
+[MapsType]
+MapsType=0
+MapsTypeName=Google Street Maps - xLocal language
+
+[AREA]
+LeftLongitude=24
+RightLongitude=36
+TopLatitude=32.5
+BottomLatitude=21.5
+
+Left_Longitude_download=   22.50000000000000
+Right_Longitude_download=   36.56250000000000
+Top_Latitude_download=   34.30714385628804
+Bottom_Latitude_download=   19.31114335506464
+
+[Zoom]
+Zoom=7
+
+[XY]
+MinX=72
+MinY=51
+MaxX=76
+MaxY=56
+
+[FolderStyle]
+FolderStyleValue=2
+[TilenameStyle]
+TilenameStyleValue=2
+
+
+
+
+
+
+

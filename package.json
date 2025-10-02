@@ -1,0 +1,53 @@
+{
+  "name": "electron-react-offline-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Electron + React (Vite) boilerplate for offline maps with shapefile support",
+  "main": "electron-main/main.js",
+  "scripts": {
+    "dev": "cross-env ELECTRON_START_URL=http://localhost:5173 concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "start": "electron .",
+    "build:renderer": "vite build",
+    "build": "npm run build:renderer && electron-builder",
+    "package": "electron-builder",
+    "preview": "vite preview"
+  },
+  "build": {
+    "appId": "com.example.electronreactofflinemap",
+    "productName": "Electron React Offline Map",
+    "files": [
+      "dist/**",
+      "electron-main/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "public/tiles",
+        "to": "tiles",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ]
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1",
+    "shpjs": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.20",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^9.0.1",
+    "cross-env": "^7.0.3",
+    "electron": "^31.3.1",
+    "electron-builder": "^24.13.3",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.1",
+    "wait-on": "^7.2.0"
+  }
+}

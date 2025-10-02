@@ -1,0 +1,35 @@
+[MapsType]
+MapsType=1450
+MapsTypeName=Apple Maps - default
+
+[AREA]
+LeftLongitude=24
+RightLongitude=36
+TopLatitude=32.5
+BottomLatitude=21.5
+
+Left_Longitude_download=   23.99414062500000
+Right_Longitude_download=   36.03515625000000
+Top_Latitude_download=   32.54681317351515
+Bottom_Latitude_download=   21.45306863308678
+
+[Zoom]
+Zoom=12
+
+[XY]
+MinX=2321
+MinY=1656
+MaxX=2457
+MaxY=1797
+
+[FolderStyle]
+FolderStyleValue=2
+[TilenameStyle]
+TilenameStyleValue=2
+
+
+
+
+
+
+
